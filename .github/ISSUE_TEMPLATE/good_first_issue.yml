@@ -1,0 +1,52 @@
+name: Good first issue (maintainer scoping)
+description: Maintainers scope a small, mentored onboarding task.
+title: '[Onboarding]: '
+labels:
+- help wanted
+body:
+- type: markdown
+  attributes:
+    value: For maintainer scoping. GitHub forms cannot restrict submitters by role. A maintainer must
+      verify scope and add the good first issue label after review.
+- type: dropdown
+  id: repository
+  attributes:
+    label: Affected repository
+    description: Select the project.
+    options:
+    - kheleo-core-backend
+    - kheleo-web-dashboards
+    - kheleo-mobile-app
+    - kheleo-iot-telemetry
+    - kheleo-ai-models
+    - .github
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: Task goal
+    description: Describe a small change and why it matters.
+  validations:
+    required: true
+- type: textarea
+  id: files
+  attributes:
+    label: Files to touch
+    description: Exact paths, scope boundaries and files that must not change.
+  validations:
+    required: true
+- type: textarea
+  id: acceptance
+  attributes:
+    label: Acceptance criteria
+    description: Observable behavior and exact verification commands; use synthetic fixtures.
+  validations:
+    required: true
+- type: textarea
+  id: mentorship
+  attributes:
+    label: Mentorship notes
+    description: Maintainer contact, setup prerequisites, useful documentation and expected task size.
+  validations:
+    required: true

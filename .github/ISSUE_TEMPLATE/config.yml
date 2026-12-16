@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/KheLEO/.github/blob/main/SECURITY.md
+    about: Do not disclose vulnerabilities in public issues.
+  - name: Community questions and support
+    url: https://github.com/KheLEO/.github/discussions
+    about: Setup, architecture, learning and collaboration questions.
+  - name: Private inquiries and other support channels
+    url: https://github.com/KheLEO/.github/blob/main/SUPPORT.md
+    about: Organizer, scout, partnership and conduct contact routes.

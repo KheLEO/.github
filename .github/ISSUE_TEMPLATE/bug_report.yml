@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a reproducible, non-security defect.
+title: '[Bug]: '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Do not post vulnerabilities, secrets, raw identity evidence, athlete video or biometric records
+      here. Use the private security reporting policy for vulnerabilities. Use synthetic data and redact
+      logs/screenshots.
+- type: dropdown
+  id: repository
+  attributes:
+    label: Affected repository
+    description: Select the affected project.
+    options:
+    - kheleo-core-backend
+    - kheleo-web-dashboards
+    - kheleo-mobile-app
+    - kheleo-iot-telemetry
+    - kheleo-ai-models
+    - .github
+  validations:
+    required: true
+- type: input
+  id: revision
+  attributes:
+    label: Revision / version
+    description: Commit SHA or release, plus deployment environment.
+  validations:
+    required: true
+- type: textarea
+  id: device
+  attributes:
+    label: Device and browser
+    description: OS, device model, browser/version, viewport width (especially Android at 360px); Bluetooth/camera
+      availability if relevant.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Reproduction steps
+    description: Numbered steps with synthetic inputs and prerequisites.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+    description: What should happen?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+    description: What happened instead?
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Logs / screenshots
+    description: Optional sanitized logs and screenshots. Remove personal data and credentials.
+  validations:
+    required: false

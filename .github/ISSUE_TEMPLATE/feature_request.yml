@@ -1,0 +1,47 @@
+name: Feature request
+description: Propose a focused improvement aligned with the platform.
+title: '[Feature]: '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Do not post vulnerabilities, secrets, raw identity evidence, athlete video or biometric records
+      here. Use the private security reporting policy for vulnerabilities. Use synthetic data and redact
+      logs/screenshots.
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem statement
+    description: Who is affected, and what current limitation exists?
+  validations:
+    required: true
+- type: textarea
+  id: solution
+  attributes:
+    label: Proposed solution
+    description: Describe behavior, alternatives and success criteria.
+  validations:
+    required: true
+- type: dropdown
+  id: persona
+  attributes:
+    label: Affected persona
+    description: Select the primary user.
+    options:
+    - Athlete
+    - Organizer
+    - Scout
+    - Admin
+    - Policy maker
+    - Contributor
+  validations:
+    required: true
+- type: textarea
+  id: architecture
+  attributes:
+    label: Alignment with KheLEO architecture
+    description: Explain on-device processing, API boundaries, low-end Android, privacy, fairness and
+      IoT safety implications. Major changes require an RFC.
+  validations:
+    required: true
