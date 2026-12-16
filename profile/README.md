@@ -1,8 +1,9 @@
 <div align="center">
 
-<!-- Add the official emblem here when assets/kheleo-logo.png is supplied:
-<img src="https://raw.githubusercontent.com/KheLEO/.github/main/assets/kheleo-logo.png" alt="KheLEO Golden Lion" width="160" />
--->
+<!-- Add the official emblem here when assets/kheleo-logo.png is supplied: -->
+
+<img src="https://raw.githubusercontent.com/KheLEO/.github/main/assets/d7579144-c13d-42a1-b79f-763067d03c4a (1).png" alt="KheLEO Golden Lion" width="160" />
+
 
 # KheLEO
 
